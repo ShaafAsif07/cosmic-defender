@@ -52,7 +52,7 @@ In menus, press **1** to launch, **2** for the briefing, **3** for the leaderboa
 
 ## Team
 
-- [Muhmmad Shaaf Asif - Team Lead]
-- [Abisha Khurram]
-- [Eykaan Saeed]
+- Muhmmad Shaaf Asif - Team Lead
+- Abisha Khurram
+- Eykaan Saeed
 
